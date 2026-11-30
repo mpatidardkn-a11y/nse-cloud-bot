@@ -1,11 +1,12 @@
+RELIANCE|Reliance Industries Limited
 HDFCBANK|HDFC Bank Limited
 BHARTIARTL|Bharti Airtel Limited
 JPL|Jio Platforms Limited
 ICICIBANK|ICICI Bank Limited
 SBIN|State Bank of India
+TCS|Tata Consultancy Services Limited
 BAJFINANCE|Bajaj Finance Limited
 LT|Larsen & Toubro Limited
-LICI|Life Insurance Corporation Of India
 HINDUNILVR|Hindustan Unilever Limited
 KOTAKBANK|Kotak Mahindra Bank Limited
 INFY|Infosys Limited
@@ -29,6 +30,7 @@ BEL|Bharat Electronics Limited
 BAJAJFINSV|Bajaj Finserv Limited
 BAJAJ-AUTO|Bajaj Auto Limited
 ONGC|Oil & Natural Gas Corporation Limited
+LICI|Life Insurance Corporation Of India
 NESTLEIND|Nestle India Limited
 POWERGRID|Power Grid Corporation of India Limited
 ASIANPAINT|Asian Paints Limited
@@ -39,9 +41,11 @@ EICHERMOT|Eicher Motors Limited
 INDIGO|InterGlobe Aviation Limited
 ADANIGREEN|Adani Green Energy Limited
 SHRIRAMFIN|Shriram Finance Limited
+TVSMOTOR|TVS Motor Company Limited
 GRASIM|Grasim Industries Limited
 HINDALCO|Hindalco Industries Limited
 TATASTEEL|Tata Steel Limited
+IOC|Indian Oil Corporation Limited
 DLF|DLF Limited
 TORNTPHARM|Torrent Pharmaceuticals Limited
 WIPRO|Wipro Limited
@@ -53,15 +57,16 @@ PNB|Punjab National Bank
 ADANIENSOL|Adani Energy Solutions Limited
 HYUNDAI|Hyundai Motor India Limited
 PIDILITIND|Pidilite Industries Limited
+UNIONBANK|Union Bank of India
 TECHM|Tech Mahindra Limited
 BSE|BSE Limited
-UNIONBANK|Union Bank of India
 TMCV|Tata Motors Limited
 CHOLAFIN|Cholamandalam Investment and Finance Company Limited
 JIOFIN|Jio Financial Services Limited
 ABB|ABB India Limited
-ICICIAMC|ICICI Prudential Asset Management Company Limited
 BHEL|Bharat Heavy Electricals Limited
+ICICIAMC|ICICI Prudential Asset Management Company Limited
+BOSCHLTD|Bosch Limited
 VAML|Vedanta Aluminium Metal Limited
 VBL|Varun Beverages Limited
 TATACAP|Tata Capital Limited
@@ -73,12 +78,12 @@ BPCL|Bharat Petroleum Corporation Limited
 APOLLOHOSP|Apollo Hospitals Enterprise Limited
 BAJAJHLDNG|Bajaj Holdings & Investment Limited
 LTM|LTM Limited
-HDFCLIFE|HDFC Life Insurance Company Limited
 SIEMENS|Siemens Limited
+HDFCLIFE|HDFC Life Insurance Company Limited
 INDHOTEL|The Indian Hotels Company Limited
-LODHA|Lodha Developers Limited
-IDEA|Vodafone Idea Limited
 INDIANB|Indian Bank
+IDEA|Vodafone Idea Limited
+LODHA|Lodha Developers Limited
 CGPOWER|CG Power and Industrial Solutions Limited
 LENSKART|Lenskart Solutions Limited
 BRITANNIA|Britannia Industries Limited
@@ -93,13 +98,13 @@ HDFCAMC|HDFC Asset Management Company Limited
 JINDALSTEL|JINDAL STEEL LIMITED
 ZYDUSLIFE|Zydus Lifesciences Limited
 DRREDDY|Dr. Reddy's Laboratories Limited
-HEROMOTOCO|Hero MotoCorp Limited
 TATACONSUM|TATA CONSUMER PRODUCTS LIMITED
+HEROMOTOCO|Hero MotoCorp Limited
 ABCAPITAL|Aditya Birla Capital Limited
 POLYCAB|Polycab India Limited
 PAYTM|One 97 Communications Limited
-ENRIN|Siemens Energy India Limited
 MANKIND|Mankind Pharma Limited
+ENRIN|Siemens Energy India Limited
 GVT&D|GE Vernova T&D India Limited
 PFC|Power Finance Corporation Limited
 IRFC|Indian Railway Finance Corporation Limited
@@ -108,11 +113,12 @@ GMRAIRPORT|GMR AIRPORTS LIMITED
 UNITDSPR|United Spirits Limited
 MUTHOOTFIN|Muthoot Finance Limited
 MAXHEALTH|Max Healthcare Institute Limited
-AUROPHARMA|Aurobindo Pharma Limited
 PERSISTENT|Persistent Systems Limited
+AUROPHARMA|Aurobindo Pharma Limited
 TATAPOWER|Tata Power Company Limited
 NYKAA|FSN E-Commerce Ventures Limited
 INDUSTOWER|Indus Towers Limited
+MCX|Multi Commodity Exchange of India Limited
 VEDL|Vedanta Limited
 AMBUJACEM|Ambuja Cements Limited
 TMPV|Tata Motors Passenger Vehicles Limited
@@ -121,8 +127,9 @@ MANIPALHOS|Manipal Health Enterprises Limited
 LUPIN|Lupin Limited
 COFORGE|Coforge Limited
 SHREECEM|SHREE CEMENT LIMITED
-JSWENERGY|JSW Energy Limited
 FEDERALBNK|The Federal Bank Limited
+ASHOKLEY|Ashok Leyland Limited
+JSWENERGY|JSW Energy Limited
 LLOYDSME|Lloyds Metals And Energy Limited
 ICICIGI|ICICI Lombard General Insurance Company Limited
 BHARATFORG|Bharat Forge Limited
@@ -135,8 +142,9 @@ GLENMARK|Glenmark Pharmaceuticals Limited
 PHOENIXLTD|The Phoenix Mills Limited
 UNOMINDA|UNO Minda Limited
 NAUKRI|Info Edge (India) Limited
-BHARTIHEXA|Bharti Hexacom Limited
+RECLTD|REC Limited
 PRESTIGE|Prestige Estates Projects Limited
+BHARTIHEXA|Bharti Hexacom Limited
 MAZDOCK|Mazagon Dock Shipbuilders Limited
 NHPC|NHPC Limited
 SRF|SRF Limited
@@ -144,35 +152,35 @@ ATHERENERG|Ather Energy Limited
 IDFCFIRSTB|IDFC First Bank Limited
 INDUSINDBK|IndusInd Bank Limited
 BANKINDIA|Bank of India
-MAHABANK|Bank of Maharashtra
-MOTILALOFS|Motilal Oswal Financial Services Limited
 AUBANK|AU Small Finance Bank Limited
+MOTILALOFS|Motilal Oswal Financial Services Limited
+MAHABANK|Bank of Maharashtra
 DABUR|Dabur India Limited
 HAVELLS|Havells India Limited
 OIL|Oil India Limited
-NTPCGREEN|NTPC Green Energy Limited
 LTF|L&T Finance Limited
+NTPCGREEN|NTPC Green Energy Limited
 OBEROIRLTY|Oberoi Realty Limited
 WAAREEENER|Waaree Energies Limited
 KALYANKJIL|Kalyan Jewellers India Limited
 ICICILIFE|ICICI Life Insurance Limited
 SAIL|Steel Authority of India Limited
 NAM-INDIA|Nippon Life India Asset Management Limited
-BAJAJHFL|Bajaj Housing Finance Limited
 INDOMIM|INDO-MIM Limited
+BAJAJHFL|Bajaj Housing Finance Limited
 ASTERDM|Aster DM Quality Care Limited
 FORTIS|Fortis Healthcare Limited
 RADICO|Radico Khaitan Limited
 ALKEM|Alkem Laboratories Limited
-RBLBANK|RBL Bank Limited
 WELCORP|Welspun Corp Limited
 ATGL|Adani Total Gas Limited
+RBLBANK|RBL Bank Limited
 NMDC|NMDC Limited
-LINDEINDIA|Linde India Limited
-JSL|Jindal Stainless Limited
 APARINDS|Apar Industries Limited
 IOB|Indian Overseas Bank
 BIOCON|Biocon Limited
+LINDEINDIA|Linde India Limited
+JSL|Jindal Stainless Limited
 GICRE|General Insurance Corporation of India
 GODREJPROP|Godrej Properties Limited
 TORNTPOWER|Torrent Power Limited
@@ -183,14 +191,14 @@ NATIONALUM|National Aluminium Company Limited
 YESBANK|Yes Bank Limited
 GLAND|Gland Pharma Limited
 ANTHEM|Anthem Biosciences Limited
-SONACOMS|Sona BLW Precision Forgings Limited
 POLICYBZR|PB Fintech Limited
-BERGEPAINT|Berger Paints (I) Limited
+SONACOMS|Sona BLW Precision Forgings Limited
 MRF|MRF Limited
+BERGEPAINT|Berger Paints (I) Limited
 SBICARD|SBI Cards and Payment Services Limited
 NAVINFLUOR|Navin Fluorine International Limited
-FLUOROCHEM|Gujarat Fluorochemicals Limited
 360ONE|360 ONE WAM LIMITED
+FLUOROCHEM|Gujarat Fluorochemicals Limited
 CPPLUS|Aditya Infotech Limited
 CUPID|Cupid Limited
 FACT|Fertilizers and Chemicals Travancore Limited
@@ -203,8 +211,8 @@ COLPAL|Colgate Palmolive (India) Limited
 UPL|UPL Limited
 SWIGGY|Swiggy Limited
 AIIL|Authum Investment & Infrastructure Limited
-MPHASIS|MphasiS Limited
 GLAXO|GlaxoSmithKline Pharmaceuticals Limited
+MPHASIS|MphasiS Limited
 PIRAMALFIN|Piramal Finance Limited
 SUNDARMFIN|Sundaram Finance Limited
 BALKRISIND|Balkrishna Industries Limited
@@ -214,8 +222,8 @@ VMM|Vishal Mega Mart Limited
 LTTS|L&T Technology Services Limited
 EMCURE|Emcure Pharmaceuticals Limited
 PATANJALI|Patanjali Foods Limited
-POONAWALLA|Poonawalla Fincorp Limited
 TIINDIA|Tube Investments of India Limited
+POONAWALLA|Poonawalla Fincorp Limited
 JKCEMENT|JK Cement Limited
 AJANTPHARM|Ajanta Pharma Limited
 APLAPOLLO|APL Apollo Tubes Limited
@@ -228,8 +236,8 @@ NH|Narayana Hrudayalaya Ltd.
 RVNL|Rail Vikas Nigam Limited
 MEDANTA|Global Health Limited
 BDL|Bharat Dynamics Limited
-VOLTAS|Voltas Limited
 M&MFIN|Mahindra & Mahindra Financial Services Limited
+VOLTAS|Voltas Limited
 ITCHOTELS|ITC Hotels Limited
 SAILIFE|Sai Life Sciences Limited
 PWL|Physicswallah Limited
@@ -241,73 +249,75 @@ ENDURANCE|Endurance Technologies Limited
 KEI|KEI Industries Limited
 KARURVYSYA|Karur Vysya Bank Limited
 BLUESTARCO|Blue Star Limited
-IREDA|Indian Renewable Energy Development Agency Limited
 GODREJIND|Godrej Industries Limited
+IREDA|Indian Renewable Energy Development Agency Limited
+PAGEIND|Page Industries Limited
 ANGELONE|Angel One Limited
 DELHIVERY|Delhivery Limited
-PAGEIND|Page Industries Limited
 EXIDEIND|Exide Industries Limited
-NUVAMA|Nuvama Wealth Management Limited
 ASTRAL|Astral Limited
+NUVAMA|Nuvama Wealth Management Limited
 STARHEALTH|Star Health and Allied Insurance Company Limited
-ACUTAAS|Acutaas Chemicals Limited
 UBL|United Breweries Limited
+ACUTAAS|Acutaas Chemicals Limited
 LALPATHLAB|Dr. Lal Path Labs Ltd.
 DHOOTTRANS|Dhoot Transmission Limited
 KIMS|Krishna Institute of Medical Sciences Limited
 NLCINDIA|NLC India Limited
 LICHSGFIN|LIC Housing Finance Limited
 CONCOR|Container Corporation of India Limited
-3MINDIA|3M India Limited
 ZETWERK|Zetwerk Manufacturing Businesses Limited
+3MINDIA|3M India Limited
 AEGISVOPAK|Aegis Vopak Terminals Limited
 CRAFTSMAN|Craftsman Automation Limited
+AIAENG|AIA Engineering Limited
 HUDCO|Housing & Urban Development Corporation Limited
 RUBICON|Rubicon Research Limited
 PPLPHARMA|Piramal Pharma Limited
 THERMAX|Thermax Limited
-PNBHOUSING|PNB Housing Finance Limited
 UCOBANK|UCO Bank
-CDSL|Central Depository Services (India) Limited
 HEXT|Hexaware Technologies Limited
+CDSL|Central Depository Services (India) Limited
+PNBHOUSING|PNB Housing Finance Limited
 ACMESOLAR|Acme Solar Holdings Limited
+GABRIEL|Gabriel India Limited
 CENTRALBK|Central Bank of India
+SANSERA|Sansera Engineering Limited
 COCHINSHIP|Cochin Shipyard Limited
 ASAHIINDIA|Asahi India Glass Limited
-GABRIEL|Gabriel India Limited
-SANSERA|Sansera Engineering Limited
 TATAINVEST|Tata Investment Corporation Limited
 MRPL|Mangalore Refinery and Petrochemicals Limited
 SYRMA|Syrma SGS Technology Limited
-URBANCO|Urban Company Limited
 CRISIL|Crisil Limited
+URBANCO|Urban Company Limited
 TATATECH|Tata Technologies Limited
 ABSLAMC|Aditya Birla Sun Life AMC Limited
 ESCORTS|Escorts Kubota Limited
 GODFRYPHLP|Godfrey Phillips India Limited
 DALBHARAT|Dalmia Bharat Limited
 MSUMI|Motherson Sumi Wiring India Limited
+JUBLFOOD|Jubilant Foodworks Limited
 HSCL|Himadri Speciality Chemical Limited
 NEULANDLAB|Neuland Laboratories Limited
-APOLLOTYRE|Apollo Tyres Limited
 WELSPUNLIV|Welspun Living Limited
+APOLLOTYRE|Apollo Tyres Limited
 BANDHANBNK|Bandhan Bank Limited
 TVSHLTD|TVS Holdings Limited
 IKS|Inventurus Knowledge Solutions Limited
 FORCEMOT|FORCE MOTORS LTD
-MANAPPURAM|Manappuram Finance Limited
 REDINGTON|Redington Limited
-CEMPRO|Cemindia Projects Limited
+MANAPPURAM|Manappuram Finance Limited
 HONAUT|Honeywell Automation India Limited
+CEMPRO|Cemindia Projects Limited
 KIRLOSENG|Kirloskar Oil Engines Limited
-CHOLAHLDNG|Cholamandalam Financial Holdings Limited
 IIFL|IIFL Finance Limited
+CHOLAHLDNG|Cholamandalam Financial Holdings Limited
 SUNTV|Sun TV Network Limited
 ZFCVINDIA|ZF Commercial Vehicle Control Systems India Limited
 SCHNEIDER|Schneider Electric Infrastructure Limited
 ITI|ITI Limited
-NETWEB|Netweb Technologies India Limited
 GRSE|Garden Reach Shipbuilders & Engineers Limited
+NETWEB|Netweb Technologies India Limited
 NIACL|The New India Assurance Company Limited
 PIIND|PI Industries Limited
 DATAPATTNS|Data Patterns (India) Limited
@@ -318,23 +328,23 @@ HATSUN|Hatsun Agro Product Limited
 AFFLE|Affle 3i Limited
 GILLETTE|Gillette India Limited
 ACC|ACC Limited
-GODIGIT|Go Digit General Insurance Limited
-ABDL|Allied Blenders and Distillers Limited
 AETHER|Aether Industries Limited
+ABDL|Allied Blenders and Distillers Limited
 BELRISE|Belrise Industries Limited
+GODIGIT|Go Digit General Insurance Limited
 TIMKEN|Timken India Limited
 PGHH|Procter & Gamble Hygiene and Health Care Limited
-CUB|City Union Bank Limited
 THELEELA|Leela Palaces Hotels & Resorts Limited
+CUB|City Union Bank Limited
 KPIL|Kalpataru Projects International Limited
-GUJENERGY|GUJARAT ENERGY LIMITED
 GRANULES|Granules India Limited
+GUJENERGY|GUJARAT ENERGY LIMITED
 METROBRAND|Metro Brands Limited
 AWL|AWL Agri Business Limited
-CGCL|Capri Global Capital Limited
 SAGILITY|SAGILITY LIMITED
-DIACABS|Diamond Power Infrastructure Limited
+CGCL|Capri Global Capital Limited
 SJVN|SJVN Limited
+DIACABS|Diamond Power Infrastructure Limited
 SUNDRMFAST|Sundram Fasteners Limited
 EIHOTEL|EIH Limited
 HBLENGINE|HBL Engineering Limited
