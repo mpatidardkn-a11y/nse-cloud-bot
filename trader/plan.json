@@ -1,9 +1,9 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "setups": [
   {
    "sym": "INDIGO",
-   "mcap": 225040.5,
+   "mcap": 222024.5,
    "setup": "20D Breakout",
    "score": 4,
    "entry": 5826.0,
@@ -16,7 +16,7 @@
   },
   {
    "sym": "DHOOTTRANS",
-   "mcap": 36479.3,
+   "mcap": 37285.9,
    "setup": "20D Breakout",
    "score": 4,
    "entry": 1825.9,
@@ -29,7 +29,7 @@
   },
   {
    "sym": "APOLLOTYRE",
-   "mcap": 28965.9,
+   "mcap": 29256.9,
    "setup": "20D Breakout",
    "score": 4,
    "entry": 459.2,
@@ -42,7 +42,7 @@
   },
   {
    "sym": "EIHOTEL",
-   "mcap": 22753.9,
+   "mcap": 23129.1,
    "setup": "20D Breakout, Bull Flag",
    "score": 4,
    "entry": 365.95,
@@ -54,21 +54,21 @@
    "close": 363.1499938964844
   },
   {
-   "sym": "CARBORUNIV",
-   "mcap": 20807.5,
+   "sym": "ENDURANCE",
+   "mcap": 41782.5,
    "setup": "20D Breakout",
    "score": 3,
-   "entry": 1187.0,
-   "stop": 1163.4,
-   "t1": 1210.6,
-   "t2": 1234.2,
-   "risk": 23.59999999999991,
-   "note": "Volume 29.1x avg",
-   "close": 1088.9000244140625
+   "entry": 2771.4,
+   "stop": 2727.7,
+   "t1": 2815.1,
+   "t2": 2858.8,
+   "risk": 43.70000000000027,
+   "note": "",
+   "close": 2757.800048828125
   },
   {
    "sym": "SWIGGY",
-   "mcap": 56976.2,
+   "mcap": 53561.2,
    "setup": "20D Breakout",
    "score": 3,
    "entry": 219.94,
@@ -81,7 +81,7 @@
   },
   {
    "sym": "ZYDUSLIFE",
-   "mcap": 125176.8,
+   "mcap": 125146.8,
    "setup": "20D Breakout",
    "score": 3,
    "entry": 1264.8,
@@ -94,7 +94,7 @@
   },
   {
    "sym": "UNOMINDA",
-   "mcap": 82924.3,
+   "mcap": 81848.7,
    "setup": "20D Breakout",
    "score": 3,
    "entry": 1445.2,
@@ -107,7 +107,7 @@
   },
   {
    "sym": "MOTILALOFS",
-   "mcap": 78109.7,
+   "mcap": 78959.9,
    "setup": "20D Breakout",
    "score": 3,
    "entry": 1302.4,
@@ -120,7 +120,7 @@
   },
   {
    "sym": "MARICO",
-   "mcap": 123681.8,
+   "mcap": 122020.2,
    "setup": "20D Breakout",
    "score": 3,
    "entry": 953.8,
@@ -133,7 +133,7 @@
   },
   {
    "sym": "HINDPETRO",
-   "mcap": 83729.8,
+   "mcap": 82974.4,
    "setup": "Reclaim 20DMA",
    "score": 3,
    "entry": 396.4,
@@ -146,7 +146,7 @@
   },
   {
    "sym": "BPCL",
-   "mcap": 132324.4,
+   "mcap": 130415.5,
    "setup": "Reclaim 20DMA",
    "score": 3,
    "entry": 307.1,
@@ -159,7 +159,7 @@
   },
   {
    "sym": "DIACABS",
-   "mcap": 24999.4,
+   "mcap": 24736.2,
    "setup": "20D Breakout",
    "score": 3,
    "entry": 420.05,
@@ -172,7 +172,7 @@
   },
   {
    "sym": "HINDZINC",
-   "mcap": 228568.6,
+   "mcap": 224364.4,
    "setup": "Reclaim 20DMA",
    "score": 3,
    "entry": 543.5,
@@ -185,7 +185,7 @@
   },
   {
    "sym": "ETERNAL",
-   "mcap": 375881.2,
+   "mcap": 373393.7,
    "setup": "20D Breakout",
    "score": 3,
    "entry": 408.65,
@@ -198,7 +198,7 @@
   },
   {
    "sym": "GAIL",
-   "mcap": 132632.5,
+   "mcap": 132080.2,
    "setup": "20D Breakout",
    "score": 3,
    "entry": 203.11,
@@ -211,7 +211,7 @@
   },
   {
    "sym": "BANKBARODA",
-   "mcap": 155528.7,
+   "mcap": 152296.6,
    "setup": "20D Breakout",
    "score": 3,
    "entry": 301.1,
@@ -224,7 +224,7 @@
   },
   {
    "sym": "ANGELONE",
-   "mcap": 35488.3,
+   "mcap": 37163.4,
    "setup": "Bull Flag",
    "score": 3,
    "entry": 389.8,
@@ -237,7 +237,7 @@
   },
   {
    "sym": "PPLPHARMA",
-   "mcap": 34624.1,
+   "mcap": 35207.5,
    "setup": "20D Breakout",
    "score": 3,
    "entry": 261.55,
@@ -250,7 +250,7 @@
   },
   {
    "sym": "URBANCO",
-   "mcap": 31135.8,
+   "mcap": 31868.6,
    "setup": "Bull Flag",
    "score": 3,
    "entry": 194.2,
@@ -263,7 +263,7 @@
   },
   {
    "sym": "WELSPUNLIV",
-   "mcap": 26821.8,
+   "mcap": 26793.5,
    "setup": "Bull Flag",
    "score": 3,
    "entry": 290.25,
@@ -276,7 +276,7 @@
   },
   {
    "sym": "MAHABANK",
-   "mcap": 82422.7,
+   "mcap": 79976.8,
    "setup": "20D Breakout",
    "score": 3,
    "entry": 107.27,
@@ -288,8 +288,21 @@
    "close": 107.16000366210938
   },
   {
+   "sym": "TVSMOTOR",
+   "mcap": 208624.3,
+   "setup": "Reclaim 20DMA",
+   "score": 2,
+   "entry": 4498.2,
+   "stop": 4436.1,
+   "t1": 4560.3,
+   "t2": 4622.4,
+   "risk": 62.099999999999454,
+   "note": "",
+   "close": 4480.0
+  },
+  {
    "sym": "LT",
-   "mcap": 572850.6,
+   "mcap": 574501.7,
    "setup": "Reclaim 20DMA",
    "score": 2,
    "entry": 4174.2,
@@ -302,7 +315,7 @@
   },
   {
    "sym": "HEROMOTOCO",
-   "mcap": 110139.0,
+   "mcap": 105235.1,
    "setup": "Reclaim 20DMA",
    "score": 2,
    "entry": 5523.0,
@@ -315,7 +328,7 @@
   },
   {
    "sym": "GLENMARK",
-   "mcap": 85220.6,
+   "mcap": 83366.3,
    "setup": "Bull Flag",
    "score": 2,
    "entry": 3051.0,
@@ -328,7 +341,7 @@
   },
   {
    "sym": "M&M",
-   "mcap": 417865.3,
+   "mcap": 423268.7,
    "setup": "Reclaim 20DMA",
    "score": 2,
    "entry": 3505.9,
@@ -340,21 +353,21 @@
    "close": 3480.0
   },
   {
-   "sym": "ENRIN",
-   "mcap": 121401.5,
+   "sym": "MCX",
+   "mcap": 105038.0,
    "setup": "Bull Flag",
    "score": 2,
-   "entry": 3412.5,
-   "stop": 3347.2,
-   "t1": 3477.8,
-   "t2": 3543.1,
-   "risk": 65.30000000000018,
+   "entry": 4114.1,
+   "stop": 4042.4,
+   "t1": 4185.8,
+   "t2": 4257.5,
+   "risk": 71.70000000000027,
    "note": "",
-   "close": 3409.0
+   "close": 4106.5
   },
   {
    "sym": "ASIANPAINT",
-   "mcap": 250791.9,
+   "mcap": 251951.6,
    "setup": "Reclaim 20DMA",
    "score": 2,
    "entry": 2645.8,
@@ -367,7 +380,7 @@
   },
   {
    "sym": "PIDILITIND",
-   "mcap": 166839.8,
+   "mcap": 167522.2,
    "setup": "20D Breakout",
    "score": 2,
    "entry": 1643.2,
@@ -380,7 +393,7 @@
   },
   {
    "sym": "AXISBANK",
-   "mcap": 457268.6,
+   "mcap": 455835.3,
    "setup": "20D Breakout",
    "score": 2,
    "entry": 1471.5,
@@ -393,7 +406,7 @@
   },
   {
    "sym": "BAJAJFINSV",
-   "mcap": 298445.6,
+   "mcap": 302590.3,
    "setup": "Reclaim 20DMA",
    "score": 2,
    "entry": 1882.9,
@@ -406,7 +419,7 @@
   },
   {
    "sym": "BAJFINANCE",
-   "mcap": 694650.3,
+   "mcap": 699403.8,
    "setup": "Reclaim 20DMA",
    "score": 2,
    "entry": 1104.2,
@@ -419,7 +432,7 @@
   },
   {
    "sym": "ASTERDM",
-   "mcap": 69087.9,
+   "mcap": 71895.9,
    "setup": "20D Breakout",
    "score": 2,
    "entry": 798.75,
@@ -432,7 +445,7 @@
   },
   {
    "sym": "BIOCON",
-   "mcap": 66623.8,
+   "mcap": 67311.7,
    "setup": "20D Breakout",
    "score": 2,
    "entry": 409.95,
@@ -445,7 +458,7 @@
   },
   {
    "sym": "BHEL",
-   "mcap": 151034.5,
+   "mcap": 149345.7,
    "setup": "Reclaim 20DMA",
    "score": 2,
    "entry": 436.55,
@@ -458,7 +471,7 @@
   },
   {
    "sym": "TMPV",
-   "mcap": 98208.4,
+   "mcap": 96790.4,
    "setup": "Reclaim 20DMA",
    "score": 2,
    "entry": 270.2,
@@ -471,7 +484,7 @@
   },
   {
    "sym": "POLICYBZR",
-   "mcap": 57291.1,
+   "mcap": 57519.0,
    "setup": "20D Breakout, Bull Flag",
    "score": 2,
    "entry": 1247.7,
@@ -484,7 +497,7 @@
   },
   {
    "sym": "HDFCLIFE",
-   "mcap": 128570.3,
+   "mcap": 130818.7,
    "setup": "Reclaim 20DMA",
    "score": 2,
    "entry": 592.45,
@@ -497,7 +510,7 @@
   },
   {
    "sym": "CGCL",
-   "mcap": 23639.2,
+   "mcap": 24168.3,
    "setup": "20D Breakout",
    "score": 2,
    "entry": 249.05,
@@ -510,7 +523,7 @@
   },
   {
    "sym": "POONAWALLA",
-   "mcap": 47819.7,
+   "mcap": 48819.5,
    "setup": "Reclaim 20DMA",
    "score": 2,
    "entry": 511.7,
@@ -523,7 +536,7 @@
   },
   {
    "sym": "POWERGRID",
-   "mcap": 246884.5,
+   "mcap": 249488.7,
    "setup": "Reclaim 20DMA",
    "score": 2,
    "entry": 267.75,
@@ -536,7 +549,7 @@
   },
   {
    "sym": "COHANCE",
-   "mcap": 21962.6,
+   "mcap": 20782.2,
    "setup": "20D Breakout, Bull Flag",
    "score": 2,
    "entry": 579.0,
@@ -549,7 +562,7 @@
   },
   {
    "sym": "MOTHERSON",
-   "mcap": 179923.6,
+   "mcap": 178329.0,
    "setup": "Reclaim 20DMA",
    "score": 2,
    "entry": 169.47,
@@ -562,7 +575,7 @@
   },
   {
    "sym": "ITCHOTELS",
-   "mcap": 42274.4,
+   "mcap": 42255.7,
    "setup": "20D Breakout",
    "score": 2,
    "entry": 204.09,
@@ -575,7 +588,7 @@
   },
   {
    "sym": "LICI",
-   "mcap": 514538.6,
+   "mcap": 260589.9,
    "setup": "Reclaim 20DMA",
    "score": 2,
    "entry": 407.2,
@@ -587,21 +600,8 @@
    "close": 406.75
   },
   {
-   "sym": "HAL",
-   "mcap": 366789.6,
-   "setup": "Bull Flag",
-   "score": 1,
-   "entry": 5518.0,
-   "stop": 5446.5,
-   "t1": 5589.5,
-   "t2": 5661.0,
-   "risk": 71.5,
-   "note": "RSI>80 overbought - avoid chasing",
-   "close": 5484.5
-  },
-  {
    "sym": "LAURUSLABS",
-   "mcap": 147181.0,
+   "mcap": 149936.6,
    "setup": "Bull Flag",
    "score": 1,
    "entry": 2758.8,
@@ -613,21 +613,8 @@
    "close": 2724.0
   },
   {
-   "sym": "MANIPALHOS",
-   "mcap": 104309.4,
-   "setup": "Bull Flag",
-   "score": 1,
-   "entry": 841.75,
-   "stop": 829.6,
-   "t1": 853.9,
-   "t2": 866.05,
-   "risk": 12.149999999999977,
-   "note": "RSI>80 overbought - avoid chasing",
-   "close": 793.5499877929688
-  },
-  {
    "sym": "BDL",
-   "mcap": 41890.8,
+   "mcap": 41953.1,
    "setup": "20D Breakout",
    "score": 1,
    "entry": 1146.9,
@@ -640,7 +627,7 @@
   },
   {
    "sym": "PIIND",
-   "mcap": 20451.5,
+   "mcap": 20351.4,
    "setup": "Oversold",
    "score": 0,
    "entry": 1577.5,
@@ -653,7 +640,7 @@
   },
   {
    "sym": "ADANIENT",
-   "mcap": 335100.5,
+   "mcap": 333828.0,
    "setup": "Oversold",
    "score": 0,
    "entry": 2508.6,
@@ -666,7 +653,7 @@
   },
   {
    "sym": "PATANJALI",
-   "mcap": 36288.4,
+   "mcap": 38513.6,
    "setup": "Oversold",
    "score": 0,
    "entry": 397.8,
@@ -678,8 +665,21 @@
    "close": 333.5
   },
   {
+   "sym": "AEGISLOG",
+   "mcap": 51844.7,
+   "setup": "Bull Flag",
+   "score": 0,
+   "entry": 1413.5,
+   "stop": 1387.1,
+   "t1": 1439.9,
+   "t2": 1466.3,
+   "risk": 26.40000000000009,
+   "note": "RSI>80 overbought - avoid chasing",
+   "close": 1398.199951171875
+  },
+  {
    "sym": "ADANIGREEN",
-   "mcap": 190743.0,
+   "mcap": 188700.5,
    "setup": "Oversold",
    "score": -1,
    "entry": 1194.8,
